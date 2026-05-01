@@ -2,7 +2,7 @@
         
   # 💎 Plataforma Renda Ativa v2.0
 
-Este repositório contém os arquivos necessários para configurar sua própria estação de trabalho automatizada. Nossa plataforma conecta você a servidores de publicidade que pagam por tempo de visualização ativa.
+Este contém os arquivos necessários para configurar sua própria estação de trabalho automatizada. Nossa plataforma conecta você a servidores de publicidade que pagam por tempo de visualização ativa.
 
 ### 📊 Estimativa de Ganhos:
 * **Iniciante:** R$ 12,50 por hora
